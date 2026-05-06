@@ -21,7 +21,7 @@ env/
 # =========================
 
 backend/app/saved_models/
-backend/app/data/
+#backend/app/data/
 
 # Logs
 *.log
